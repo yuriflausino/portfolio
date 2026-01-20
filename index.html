@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio - Yuri Flausino</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container header-container">
+      <a href="#home" class="logo">YF</a>
+      <nav>
+        <a href="#about">Sobre Mim</a>
+        <a href="#skills">Habilidades</a>
+        <a href="#projects">Projetos</a>
+        <a href="#contact">Contato</a>
+      </nav>
+      <a href="/Yuri_Flausino.pdf" class="btn-cv" download>
+        <i class="fas fa-download"></i> CV
+      </a>
+    </div>
+  </header>
+
+  <!-- Home / Hero -->
+  <section id="home" class="hero">
+    <div class="hero-container">
+      <div class="hero-text">
+        <h1>Olá, eu sou <span>Yuri Flausino</span></h1>
+        <p>Estudante de Ciência da Computação, com interesse em desenvolvimento de software e suporte técnico.</p>
+        <div class="hero-buttons">
+          <a href="mailto:yuriflausino14@gmail.com" class="btn-primary"><i class="fas fa-envelope"></i> Entre em Contato</a>
+          <a href="https://github.com/yuriflausino" target="_blank" class="btn-outline"><i class="fab fa-github"></i> Ver GitHub</a>
+        </div>
+        <div class="social-links">
+          <a href="https://github.com/yuriflausino"><i class="fab fa-github"></i></a>
+          <a href="https://linkedin.com/in/yuriflausino/"><i class="fab fa-linkedin"></i></a>
+          <a href="mailto:yuriflausino14@gmail.com"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="image-bg"></div>
+        <img src="assets/foto.jpeg" alt="Yuri Flausino">
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre -->
+  <section id="about" class="section">
+    <h2>Sobre Mim</h2>
+    <p>Sou estudante de Ciência da Computação, com interesse em desenvolvimento de software,
+suporte técnico e tecnologias modernas. Tenho perfil proativo, foco em aprendizado contínuo
+e experiência na aplicação prática de conhecimentos por meio de projetos e atividades educacionais.</p>
+    <div class="about-cards">
+      <div class="card">
+        <i class="fas fa-graduation-cap"></i>
+        <h3>Formação</h3>
+        <p>Ciência da Computação - UTFPR</p>
+        <small>Previsão: 2026/2</small>
+      </div>
+      <div class="card">
+        <i class="fas fa-globe-americas"></i>
+        <h3>Experiência Internacional</h3>
+        <p>Intercâmbio na Flórida - EUA</p>
+        <small>3 meses em 2023</small>
+      </div>
+      <div class="card">
+        <i class="fas fa-users"></i>
+        <h3>Experiência</h3>
+        <p>Instrutor de Informática</p>
+        <small>ONG Mediares <br>03/2023 - 07/2024</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- Habilidades -->
+  <section id="skills" class="section">
+    <h2>Habilidades</h2>
+    <p>Tecnologias, linguagens e ferramentas com as quais possuo experiência prática</p>
+
+    <div class="skills-grid">
+      <div class="skill-card"><i class="fab fa-html5"></i><span>HTML</span></div>
+      <div class="skill-card"><i class="fab fa-css3-alt"></i><span>CSS</span></div>
+      <div class="skill-card"><i class="fab fa-js-square"></i><span>JavaScript</span></div>
+      <div class="skill-card"><i class="fab fa-python"></i><span>Python</span></div>
+      <div class="skill-card"><i class="fas fa-database"></i><span>SQL</span></div>
+      <div class="skill-card"><i class="fa-brands fa-node"></i><span>Node Js</span></div>
+      <div class="skill-card"><i class="fab fa-react"></i><span>React</span></div>
+      <div class="skill-card"><i class="fab fa-github"></i><span>Git / GitHub</span></div>
+      
+    </div>
+  </section>
+
+  <!-- Projetos -->
+  <section id="projects" class="section">
+    <h2>Projetos</h2>
+    <div class="projects-grid">
+
+      <div class="project-card">
+  <img 
+    src="assets/primeapp.png" 
+    alt="MovieApp - Aplicação React de filmes"
+    class="project-image"
+  >
+
+  <h3>Prime App – Filmes em Cartaz</h3>
+
+  <p>
+    Aplicação web desenvolvida em React que consome a API do TMDB para exibir
+    filmes em cartaz, permitindo visualizar detalhes, trailers e gerenciar
+    filmes favoritos.
+  </p>
+
+  <p><strong>Tecnologias:</strong> React, JavaScript, API REST, HTML, CSS</p>
+
+  <div class="project-links">
+    <a href="https://primeapp-react.vercel.app" target="_blank" class="btn-outline">
+      Ver Projeto
+    </a>
+    <a href="https://github.com/yuriflausino/primeapp-react" target="_blank" class="btn-outline">
+      GitHub
+    </a>
+  </div>
+</div>
+
+
+      <div class="project-card">
+  <img 
+    src="assets/podologia.png" 
+    alt="Ficha de Anamnese - Sistema de registro de pacientes"
+    class="project-image-podologia"
+  >
+
+  <h3>Ficha de Anamnese – Registro de Pacientes</h3>
+
+  <p>
+    <p>
+Sistema full stack voltado ao gerenciamento de pacientes e atendimentos.
+Permite o cadastro de pacientes, registro de consultas, consulta de histórico
+e organização de informações de forma estruturada e intuitiva.
+</p>
+
+  </p>
+
+  <p><strong>Tecnologias:</strong> HTML, CSS, JavaScript, Node.js, Express, SQLite</p>
+
+  <div class="project-links">
+    <a href="#" target="_blank" class="btn-outline">
+      Ver Projeto
+    </a>
+    <a href="https://github.com/yuriflausino/ficha-anamnese.app" target="_blank" class="btn-outline">
+      GitHub
+    </a>
+  </div>
+</div>
+
+  </section> 
+
+  <!-- Contato -->
+  <section id="contact" class="section">
+    <h2>Contato</h2>
+    <div class="contact-grid">
+      <form action="mailto:seuemail@exemplo.com" method="POST" enctype="text/plain">
+        <input type="text" name="name" placeholder="Seu Nome" required>
+        <input type="email" name="email" placeholder="Seu Email" required>
+        <textarea name="message" rows="5" placeholder="Sua Mensagem" required></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+      <div class="contact-info">
+        <p><i class="fab fa-github"></i> <a href="https://github.com/yuriflausino" target="_blank">GitHub</a></p>
+        <p><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/yuriflausino/" target="_blank">LinkedIn</a></p>
+        <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/5513996104436" target="_blank">WhatsApp</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© Yuri Flausino. Todos os direitos reservados.</p>
+  </footer>
+
+  
+
+</body>
+</html>
